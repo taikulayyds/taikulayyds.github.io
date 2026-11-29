@@ -10803,6 +10803,40 @@ Author: YUE
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/noticelisttweak.png
 Name: 通知消散
 
+Package: com.example.noticelisttweak
+Version: 1.0.27
+Architecture: iphoneos-arm64
+Maintainer: YUE
+Installed-Size: 1632
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64/com.example.noticelisttweak_1.0.27_iphoneos-arm64.deb
+Size: 374460
+MD5sum: 7c746cd2f93a24b011036829c0954771
+SHA1: a86cfeac7d2354eabf1c3918292845b716dcfa70
+SHA256: 3fccab20b5dae94014250eaeb84e240ebed7ba4b6822429a0b1f9ffd8066b5ec
+Section: Tweaks
+Description: 通知列表、应用程序图标和横幅等烟尘消散效果
+Author: YUE
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/noticelisttweak.png
+Name: 通知消散
+
+Package: com.example.noticelisttweak
+Version: 1.0.27
+Architecture: iphoneos-arm64e
+Maintainer: YUE
+Installed-Size: 1632
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.example.noticelisttweak_1.0.27_iphoneos-arm64e.deb
+Size: 374308
+MD5sum: b6e878d7f924ddccb66c140294852442
+SHA1: 81af8e7c9794d761b7e1707f21161704ba814ae1
+SHA256: 33c2519b8c2215f86dd902ce030e6c8e27546be4fafb1b78ff7d9530ad6b149e
+Section: Tweaks
+Description: 通知列表、应用程序图标和横幅等烟尘消散效果
+Author: YUE
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/noticelisttweak.png
+Name: 通知消散
+
 Package: com.exile90.icleanerpro
 Version: 7.10.0
 Architecture: iphoneos-arm64
@@ -20163,6 +20197,40 @@ Author: zhuifeng
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
 Name: VPN热点共享
 
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.5
+Architecture: iphoneos-arm64
+Maintainer: zhuifeng
+Installed-Size: 1180
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.4.5_iphoneos-arm64.deb
+Size: 116712
+MD5sum: 6532d0fc6265030bd99ade699e41fc6b
+SHA1: 955ffb9786b587c9f8f28b97e60537405bfe0b9b
+SHA256: 3f05ed6b57d3caeefdd7e365f05d771fd953e9c5a43b3fa79b3c162013b13f91
+Section: Tweaks
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
+Name: VPN热点共享
+
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.5
+Architecture: iphoneos-arm64e
+Maintainer: zhuifeng
+Installed-Size: 1180
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.4.5_iphoneos-arm64e.deb
+Size: 116908
+MD5sum: 3baefe146b8a13f8b75e456ef5b763b3
+SHA1: cbf40fa961235b2ee766ec4e561c3b095bdc4e81
+SHA256: 75c337e32e9be0b29273cd7733a32e62041bc18b7efae8d72eda6ed9370ae8fd
+Section: Tweaks
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（支持无卡/关蜂窝/飞行模式共享 Wi-Fi 与 Wi-Fi+VPN 叠加、状态栏保留 Wi-Fi 图标），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
+Name: VPN热点共享
+
 Package: com.shtm.flexibleexpression
 Version: 1.2.0
 Architecture: iphoneos-arm64
@@ -20440,6 +20508,40 @@ Size: 262984
 MD5sum: 9bb264150777d0d1480248cd7b849ae0
 SHA1: ab93a6823525ef8d0e5b9264d22ac1acdb8b3fa7
 SHA256: a6195636057e6ff51f00a59bf40f8de2f45d0b39b84c28c1390125e41b3b2101
+Section: Tweaks
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Name: AppStoreTroller
+
+Package: com.sini921.appstoretroller
+Version: 0.1.2-11
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 1600
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: ./debs/iphoneos-arm64/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64.deb
+Size: 263564
+MD5sum: 263ca1bda297ff64797073ef7617d606
+SHA1: 3441a9e8e060b966284e11d0e03d2eac66603861
+SHA256: 689204db86407c4b5ede4ac087dab13cd48864612e4056c27071023831920d65
+Section: Tweaks
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Name: AppStoreTroller
+
+Package: com.sini921.appstoretroller
+Version: 0.1.2-11
+Architecture: iphoneos-arm64e
+Maintainer: SINI
+Installed-Size: 1580
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: ./debs/iphoneos-arm64e/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e.deb
+Size: 261608
+MD5sum: a14fe03dd51175074c1174d60e7c3216
+SHA1: 33f5590df78c79fb24bba6e6769cde4d1a4e86db
+SHA256: fd1af20b0aa39ec46ec9e419075131b0d7022fde893cade1edef70e85dc0a880
 Section: Tweaks
 Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
 Author: SINI
@@ -22115,6 +22217,40 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
 Name: LockScreenHelper
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+
+Package: com.sini921.lockscreenhelper
+Version: 0.0.1-20
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 732
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64/com.sini921.lockscreenhelper_0.0.1-20_iphoneos-arm64.deb
+Size: 90852
+MD5sum: fd9b8b3cc1b568d7827d82951b45af52
+SHA1: 8d29aae65b587582efd1b5767a840e17522ad06f
+SHA256: 1cd4c8a2fb931f34c5e1beabe000357cc0a74b6e583d0f3315733169987ef5cc
+Section: Tweaks
+Description: 锁屏界面相关的简单优化
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Name: LockScreenHelper
+
+Package: com.sini921.lockscreenhelper
+Version: 0.0.1-20
+Architecture: iphoneos-arm64e
+Maintainer: SINI
+Installed-Size: 732
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64e/com.sini921.lockscreenhelper_0.0.1-20_iphoneos-arm64e.deb
+Size: 90056
+MD5sum: 31747c41ca4919bc5afb1af4551c3e27
+SHA1: a1aaa060264c91aed96bea31ef5505b96770c453
+SHA256: 9e43cc5942cb2d9446d701348439799ac2126bd498020a86b8bda3fee323b82f
+Section: Tweaks
+Description: 锁屏界面相关的简单优化
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Name: LockScreenHelper
 
 Package: com.sini921.lstimeseconds
 Version: 0.0.5-1
@@ -26291,6 +26427,40 @@ Size: 1242232
 MD5sum: 4342d5e208f5db2a82b5741dbe14cd6b
 SHA1: b0252721502bee427a7488f3cf07dae10d7b378b
 SHA256: 928ba08ba8180eaadaa6cb2571a0738889afc9f90129eaed3ae62d26d86c8e09
+Section: Tweaks
+Description: iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
+Author: Banana
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/ios27animation.png
+Name: iOS27 Animation
+
+Package: iya.banana.ios27animation
+Version: 1.0.14-1
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4148
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64/iya.banana.ios27animation_1.0.14-1_iphoneos-arm64.deb
+Size: 1247200
+MD5sum: ec16adc64f45d96f512d675be15c84d4
+SHA1: 77f8e3c1d20bbd0f129908d1aecc3ebbe4b57eed
+SHA256: 52ba4dbb9b7d6001edae63abfcbee92041739f9a4f1487d1bd96929789ea5bf8
+Section: Tweaks
+Description: iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
+Author: Banana
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/ios27animation.png
+Name: iOS27 Animation
+
+Package: iya.banana.ios27animation
+Version: 1.0.14-1
+Architecture: iphoneos-arm64e
+Maintainer: Banana
+Installed-Size: 4144
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64e/iya.banana.ios27animation_1.0.14-1_iphoneos-arm64e.deb
+Size: 1249252
+MD5sum: 9f39eae1c1f026fc05e032571fd90adb
+SHA1: febcedd725e39136294b449a9bce9e4acc7558a2
+SHA256: 3441cc8d1b4e1197596c4621f3c4791b200a609f238fad78ee2d3828621ecdbe
 Section: Tweaks
 Description: iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
 Author: Banana
