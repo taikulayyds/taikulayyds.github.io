@@ -9992,12 +9992,12 @@ Maintainer: 妖刀
 Installed-Size: 448
 Depends: mobilesubstrate, firmware (>= 16.0), ws.hbang.alderis
 Conflicts: com.fiore.ccborder, alias20.coolcc, com.dao.coolcc, com.hk.coolcc, com.4nni3.coolcc, com.ioscreatix.sugarcane, com.hk.sugarcane13, com.daodao.sugarcane, com.hk.sugarcane, com.dao.sugarcane
-Filename: ./debs/iphoneos-arm64/CCBorder16-1.2-iphoneos-arm64.deb
-Size: 41316
-MD5sum: df44677e19b69824ec2b2e8afc22af6b
-SHA1: b7e196578c1ed6f69ac51654782c3d9f98a60983
-SHA256: 33c5ee5f93e8ec27df51995e12ace913bdfaab6c0d3b6775bcaabdb695fe4b2b
-Section: 插件
+Filename: ./debs/iphoneos-arm64/com.dao.ccborder_1.2_iphoneos-arm64.deb
+Size: 41272
+MD5sum: fb904fe0e92c303c371bb9f323a7d618
+SHA1: 65f226d16c92ece6a461567d0999d799b21b8386
+SHA256: 7581c75b8eaf961c2d848b899ec6a0cd438abbef4c096cbadf2e8efdd19489bd
+Section: Tweaks
 Description: 类iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色，亮度/音量百分百等；基于p2kdev的开源定制。
 Author: fiore & p2kdev & 妖刀
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/ccborder.png
@@ -10010,12 +10010,12 @@ Maintainer: 妖刀
 Installed-Size: 448
 Depends: mobilesubstrate, firmware (>= 16.0), ws.hbang.alderis
 Conflicts: com.fiore.ccborder, alias20.coolcc, com.dao.coolcc, com.hk.coolcc, com.4nni3.coolcc, com.ioscreatix.sugarcane, com.hk.sugarcane13, com.daodao.sugarcane, com.hk.sugarcane, com.dao.sugarcane
-Filename: ./debs/iphoneos-arm64/com.dao.ccborder_1.2_iphoneos-arm64.deb
-Size: 41272
-MD5sum: fb904fe0e92c303c371bb9f323a7d618
-SHA1: 65f226d16c92ece6a461567d0999d799b21b8386
-SHA256: 7581c75b8eaf961c2d848b899ec6a0cd438abbef4c096cbadf2e8efdd19489bd
-Section: Tweaks
+Filename: ./debs/iphoneos-arm64/CCBorder16-1.2-iphoneos-arm64.deb
+Size: 41316
+MD5sum: df44677e19b69824ec2b2e8afc22af6b
+SHA1: b7e196578c1ed6f69ac51654782c3d9f98a60983
+SHA256: 33c5ee5f93e8ec27df51995e12ace913bdfaab6c0d3b6775bcaabdb695fe4b2b
+Section: 插件
 Description: 类iOS18样式的控制中心，可调节控制中心模块形状，模块边框粗细，音量/亮度图形颜色，亮度/音量百分百等；基于p2kdev的开源定制。
 Author: fiore & p2kdev & 妖刀
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/ccborder.png
@@ -23635,10 +23635,10 @@ Maintainer: taikula & Axs & kanuo
 Installed-Size: 438
 Depends: firmware (>= 15.0)
 Filename: ./debs/iphoneos-arm64/com.taikulayyds.clean_5.2.1-15_iphoneos-arm64.deb
-Size: 135072
-MD5sum: baa3302fd76cf280520fb8ca4ad95d3e
-SHA1: 793011cea55e6413731b7fa86cde9a8a7bf4766e
-SHA256: 6400111da145013eef136e0c2c7c22b13678ce0282930ebd4cd7092e1d016662
+Size: 135248
+MD5sum: e90423a696211f2dddc4df3acdb08e01
+SHA1: c52fc560c7c0fad4aff673721852f81f9bdce785
+SHA256: 1a16fbc10d2f4988865fa10ea6e9e7552a33614eb0a76eee50578b57d76b3d51
 Section: Tweaks
 Description: 这是一款快速清理系统缓存和日志工具。
 Author: taikula & Axs & kanuo
@@ -23648,17 +23648,17 @@ Name: CacheClean
 Package: com.taikulayyds.clean
 Version: 5.2.1-15
 Architecture: iphoneos-arm64e
-Maintainer: taikula & Axs & kanuo
+Maintainer: taikula & kanuo
 Installed-Size: 438
 Depends: firmware (>= 15.0)
 Filename: ./debs/iphoneos-arm64e/com.taikulayyds.clean_5.2.1-15_iphoneos-arm64e.deb
-Size: 135124
-MD5sum: 2b35f51b0a825f6f4cee7bc894ab2a8d
-SHA1: cad8e6762ef6f6422aa5b0da1c5f191c6b1ea27b
-SHA256: 705d543944bf6dd51377f068a7c0dcfc4114fa3dccddf8b2b506f721274d386b
+Size: 138296
+MD5sum: 5d2bb8d4a2d31a0c7924c36bbbba10cd
+SHA1: 1180dfd9436c55202209ad00a2cee8031d9a62f0
+SHA256: d2dacd39ca83fc86e48e1ef5d2eca732a847e6daf13c3ac1fbf30f6b7c9d7b24
 Section: Tweaks
 Description: 这是一款快速清理系统缓存和日志工具。
-Author: taikula & Axs & kanuo
+Author: taikula & kanuo
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/clean.png
 Name: CacheClean
 
