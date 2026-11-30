@@ -20231,6 +20231,40 @@ Author: zhuifeng
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
 Name: VPN热点共享
 
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.7
+Architecture: iphoneos-arm64
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.sharehotspotvpn.tweak_1.4.7_iphoneos-arm64.deb
+Size: 119212
+MD5sum: 312578eb25845f191558af2b4bfe923e
+SHA1: bdc4ad82e2e6c620ce43194efa1aeec9ce0f3f40
+SHA256: 5c72a1ce4cd3fd59100727bdc97be0dbf450148c8bd8ec7534e2cfff98d95119
+Section: Networking
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
+Name: VPN热点共享
+
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.7
+Architecture: iphoneos-arm64e
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.sharehotspotvpn.tweak_1.4.7_iphoneos-arm64e.deb
+Size: 119568
+MD5sum: ebbff949b48dd8c0e82f1e4a45a02cd9
+SHA1: 352fa57e3331004636dc4959122fb3ab65f26509
+SHA256: 061b5c9625c862994b534c4f972a594d548ef515b4ecf12301899e505f3a9925
+Section: Networking
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/sharehotspotvpn.png
+Name: VPN热点共享
+
 Package: com.shtm.flexibleexpression
 Version: 1.2.0
 Architecture: iphoneos-arm64
