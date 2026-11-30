@@ -23635,10 +23635,10 @@ Maintainer: taikula & Axs & kanuo
 Installed-Size: 438
 Depends: firmware (>= 15.0)
 Filename: ./debs/iphoneos-arm64/com.taikulayyds.clean_5.2.1-15_iphoneos-arm64.deb
-Size: 135044
-MD5sum: 16948b6e880ae0c26721659f0d63ef00
-SHA1: c2f101f374536bbf0671e09f338d8f4d7ef03ba4
-SHA256: 94c6e4eac8c9e52d8e3da231012b20fc69053b7aa55236887efabdacfd3e8f6a
+Size: 135072
+MD5sum: baa3302fd76cf280520fb8ca4ad95d3e
+SHA1: 793011cea55e6413731b7fa86cde9a8a7bf4766e
+SHA256: 6400111da145013eef136e0c2c7c22b13678ce0282930ebd4cd7092e1d016662
 Section: Tweaks
 Description: 这是一款快速清理系统缓存和日志工具。
 Author: taikula & Axs & kanuo
@@ -23652,10 +23652,10 @@ Maintainer: taikula & Axs & kanuo
 Installed-Size: 438
 Depends: firmware (>= 15.0)
 Filename: ./debs/iphoneos-arm64e/com.taikulayyds.clean_5.2.1-15_iphoneos-arm64e.deb
-Size: 134992
-MD5sum: 056c865fb61dcc1e41d9842530921a19
-SHA1: f2ebb7ebf9e33c150076d149f45bc8062ece1834
-SHA256: bb885cef3fb5e44e0a94213cecfddbe77727a328bc6b9d17d8ea6905a0c6ea72
+Size: 135124
+MD5sum: 2b35f51b0a825f6f4cee7bc894ab2a8d
+SHA1: cad8e6762ef6f6422aa5b0da1c5f191c6b1ea27b
+SHA256: 705d543944bf6dd51377f068a7c0dcfc4114fa3dccddf8b2b506f721274d386b
 Section: Tweaks
 Description: 这是一款快速清理系统缓存和日志工具。
 Author: taikula & Axs & kanuo
