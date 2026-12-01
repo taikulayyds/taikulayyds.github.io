@@ -22835,6 +22835,102 @@ Name: SnapBackup 备份恢复
 Sileodepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
 
 Package: com.snapbackup
+Version: 3.8.11-1
+Architecture: iphoneos-arm64
+Maintainer: kanuo
+Installed-Size: 648
+Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
+Filename: ./debs/iphoneos-arm64/com.snapbackup_3.8.11-1_iphoneos-arm64.deb
+Size: 1253688
+MD5sum: 3a61dfd994822dcf24a46230988797ca
+SHA1: bd47d6669b972dfae93f6bb0992b2287bed5d8b2
+SHA256: b00858e19e46c82a8e679f68e9399ce23aa53599a490acea8601fe51585a7054
+Section: Tweaks
+Description: 越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）
+ 轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。
+ .
+ 【核心功能】
+ - 一键备份全部已安装插件（现场重打包为 .deb）+ 软件源列表 + 插件偏好配置 plist
+ - 两种备份模式：轻量清单备份 / 完整离线备份（含 deb 安装包）
+ - 选择性备份：可勾选要备份的插件与配置，自动标记「设置有界面」的插件
+ - 插件、依赖、偏好与配置目录统一归档，记录 SHA-256、权限和所有�
+ .
+ 【恢复流程】
+ - 独立 root helper 校验备份完整性、包元数据与架构，依赖由 Sileo 处理
+ - 恢复插件后自动打开 Sileo 并加入安装队列，用户手动确认安�
+ - 备份结果支持多选恢复，自动处理 Sileo 获取及本地重新安装入队
+ - 可跳过已安装插件，独立入口批量选择本地 deb 加入 Sileo 队列
+ - 失败插件可单独重试并补入原备份，支持查看与复制工具错误日志
+ - 外观支持浅色、深色及跟随系统，自动记住选择
+ - root 扫描清理，覆盖隐根 AppGroup 缓存与日志，显示删除字节和可用空间变化
+ - 扫描系统目录占用，逐项批注可清理、需手动确认或仅查看，不明数据库禁止删除
+ - 独立文件扫描：从根目录逐层查看全手机容量，大小倒序，保留 Filza 定位且不提供删除
+ - Sileo 内仍支持多选 deb、导入文件夹与 SnapBackup 待恢复任务
+ - 使用 Sileo 原生安装队列；恢复插件与恢复配置为独立按钮
+ - 可单独恢复备份配置，也可按 Sileo 任务核验安装结果后恢复对应配置
+ - 保留恢复日志与配置覆盖前的副本
+ .
+ 【操作流程】
+ ① 备份：主页 →「一键备份」→ 选模式（全部插件 / 勾选的插件+配置 / 仅配置）→ 等待完成，备份存于 /var/mobile/Documents/SnapBackup/
+ ② 恢复配置：主页 →「恢复配置」→ 选备份�
+ ③ 恢复插件：主页 →「恢复插件」→ 选备份包 → 自动打开 Sileo 加入队列 → 手动确认安�
+ .
+ RootHide 隐根专门适配：正确读取隐根容器 apt 数据库、动态解析真实 jbroot、不受 .jbroot-xxxx 隔离目录干扰。
+ 备份目录：/var/mobile/Documents/SnapBackup/；后台不常驻，打开才执行，不耗电。
+Author: kanuo
+Dev: kanuo
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/snapbackup.png
+Name: SnapBackup 备份恢复
+
+Package: com.snapbackup
+Version: 3.8.11-1
+Architecture: iphoneos-arm64e
+Maintainer: kanuo
+Installed-Size: 648
+Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
+Filename: ./debs/iphoneos-arm64e/com.snapbackup_3.8.11-1_iphoneos-arm64e.deb
+Size: 1253376
+MD5sum: 50abca2f0806bcd58c50246ce8f04f69
+SHA1: 84b7589095bae99eec72349373b3b7b068ad7bd2
+SHA256: 3bfdcced8eebd2d096fb6408999280bee489ae1fc1a43b22633118ac972340da
+Section: Tweaks
+Description: 越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）
+ 轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。
+ .
+ 【核心功能】
+ - 一键备份全部已安装插件（现场重打包为 .deb）+ 软件源列表 + 插件偏好配置 plist
+ - 两种备份模式：轻量清单备份 / 完整离线备份（含 deb 安装包）
+ - 选择性备份：可勾选要备份的插件与配置，自动标记「设置有界面」的插件
+ - 插件、依赖、偏好与配置目录统一归档，记录 SHA-256、权限和所有�
+ .
+ 【恢复流程】
+ - 独立 root helper 校验备份完整性、包元数据与架构，依赖由 Sileo 处理
+ - 恢复插件后自动打开 Sileo 并加入安装队列，用户手动确认安�
+ - 备份结果支持多选恢复，自动处理 Sileo 获取及本地重新安装入队
+ - 可跳过已安装插件，独立入口批量选择本地 deb 加入 Sileo 队列
+ - 失败插件可单独重试并补入原备份，支持查看与复制工具错误日志
+ - 外观支持浅色、深色及跟随系统，自动记住选择
+ - root 扫描清理，覆盖隐根 AppGroup 缓存与日志，显示删除字节和可用空间变化
+ - 扫描系统目录占用，逐项批注可清理、需手动确认或仅查看，不明数据库禁止删除
+ - 独立文件扫描：从根目录逐层查看全手机容量，大小倒序，保留 Filza 定位且不提供删除
+ - Sileo 内仍支持多选 deb、导入文件夹与 SnapBackup 待恢复任务
+ - 使用 Sileo 原生安装队列；恢复插件与恢复配置为独立按钮
+ - 可单独恢复备份配置，也可按 Sileo 任务核验安装结果后恢复对应配置
+ - 保留恢复日志与配置覆盖前的副本
+ .
+ 【操作流程】
+ ① 备份：主页 →「一键备份」→ 选模式（全部插件 / 勾选的插件+配置 / 仅配置）→ 等待完成，备份存于 /var/mobile/Documents/SnapBackup/
+ ② 恢复配置：主页 →「恢复配置」→ 选备份�
+ ③ 恢复插件：主页 →「恢复插件」→ 选备份包 → 自动打开 Sileo 加入队列 → 手动确认安�
+ .
+ RootHide 隐根专门适配：正确读取隐根容器 apt 数据库、动态解析真实 jbroot、不受 .jbroot-xxxx 隔离目录干扰。
+ 备份目录：/var/mobile/Documents/SnapBackup/；后台不常驻，打开才执行，不耗电。
+Author: kanuo
+Dev: kanuo
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/snapbackup.png
+Name: SnapBackup 备份恢复
+
+Package: com.snapbackup
 Version: 3.8.2
 Architecture: iphoneos-arm64
 Maintainer: kanuo
@@ -24816,6 +24912,24 @@ SHA256: 5f71f28eb209fb01294003aa8d46d641b7f7b3dd56dd5ea2232ff7dc66453db3
 Section: Tweaks
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
 Author: TIGI Software
+Name: Filza File Manager 64-bit
+
+Package: com.tigisoftware.filza64bit
+Version: 4.0.1-5~roothide
+Architecture: iphoneos-arm64e
+Maintainer: TIGI Software
+Pre-Depends: patches-com.tigisoftware.filza64bit(= 4.0.1-5~roothide)
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: ./debs/iphoneos-arm64e/com.tigisoftware.filza64bit_4.0.1-5~roothide_iphoneos-arm64e.deb
+Size: 6975080
+MD5sum: 6e5a15f81e14800e881d56c651f44716
+SHA1: 3bfbbc6281912a787448b7cddab54bb6c0e0f043
+SHA256: 03f127756299471af2320e4835d65d42f3a95fed0611af23d779bb431f7f7db0
+Section: Tweaks
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
+Author: TIGI Software
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/filza.png
 Name: Filza File Manager 64-bit
 
 Package: com.tsangbaby.kayoko
@@ -27774,6 +27888,25 @@ MD5sum: 237c448533c069a1de6acb02eb3d9e98
 SHA1: c73e70efd68d325db403e929a4d9ebd44743037f
 SHA256: a123e3ceaf9c5c959487625c81b834e4d66456cf41ff75847e2b3c02866876d0
 Section: Tweaks
+Description: RootHide Dynamic Patches For Filza
+Author: roothide
+Name: Patches for Filza 64bit
+
+Package: roothide.patches.filza
+Version: 0.6-2
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 284
+Depends: com.roothide.patchloader
+Recommends: com.tigisoftware.filza64bit(= 4.0.1-5~roothide)
+Conflicts: com.tigisoftware.filza64bit(>> 4.0.1-5~roothide), com.tigisoftware.filza64bit(<< 4.0.1-5~roothide)
+Provides: patches-com.tigisoftware.filza64bit(= 4.0.1-5~roothide)
+Filename: ./debs/iphoneos-arm64e/roothide.patches.filza_0.6-2_iphoneos-arm64e.deb
+Size: 34408
+MD5sum: fdbad53c9fe325188e163c95f6694255
+SHA1: f341ca30bbefa2f6825516091896894626d5fab6
+SHA256: f8066af86eb587d43f2d7127e227d606b4aa50ca0631a9c6f1089b52e61ffcee
+Section: 依赖
 Description: RootHide Dynamic Patches For Filza
 Author: roothide
 Name: Patches for Filza 64bit
