@@ -10874,6 +10874,47 @@ Author: Ivano Bilenchi <support@ib-soft.net>
 Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/icleanerpro.png
 Name: iCleaner Pro
 
+Package: com.exile90.icleanerpro
+Version: 7.10.1
+Architecture: iphoneos-arm64
+Maintainer: Ivano Bilenchi <support@ib-soft.net>
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: ./debs/iphoneos-arm64/com.exile90.icleanerpro_7.10.1_iphoneos-arm64.deb
+Size: 983700
+MD5sum: 0e198a6014f539e07a770c96565face1
+SHA1: 288ec4c7f200ffad5d55ab4fb37d4e2647422eb7
+SHA256: 2eaf15959db339a7ab26c7d56b5c92dfd9087710f3db1e0051a5b492dfbd7994
+Section: Utilities
+Homepage: http://ib-soft.net/icleaner
+Description: The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi <support@ib-soft.net>
+Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/Icons/iCleaner.png
+Name: iCleaner Pro
+
+Package: com.exile90.icleanerpro
+Version: 7.10.1
+Architecture: iphoneos-arm64e
+Maintainer: Ivano Bilenchi <support@ib-soft.net>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: ./debs/iphoneos-arm64e/com.exile90.icleanerpro_7.10.1_iphoneos-arm64e.deb
+Size: 972052
+MD5sum: caf106e25cf4475c08bb6d371fd15304
+SHA1: 55034763461a1736b8acb4a43762949198d47cdf
+SHA256: 5a6634870ba25096f11e4d374e7dd5246a43524ffd728e89e99bd03e1bebad34
+Section: Utilities
+Homepage: http://ib-soft.net/icleaner
+Description: The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi <support@ib-soft.net>
+Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/Icons/iCleaner.png
+Name: iCleaner Pro
+
 Package: com.fiore.calculatorconverter
 Version: 1.0.1
 Architecture: iphoneos-arm64
