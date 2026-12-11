@@ -1,0 +1,60 @@
+name: Validate and publish repository
+
+on:
+  push:
+    branches: [mina]
+    paths:
+      - 'debs/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/refresh.yml'
+      - 'Release'
+      - 'index.html'
+      - 'CydiaIcon.png'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apt-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/mina'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install archive and version tools
+        run: sudo apt-get update -qq && sudo apt-get install -y zstd dpkg-dev
+      - name: Regression tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Archive direct uploads by package Architecture without changing bytes
+        run: python3 scripts/organize_debs.py --source . --apply --report "$RUNNER_TEMP/deb-archive.json"
+      - name: Validate every original DEB and build latest-only site
+        run: python3 scripts/build_repo.py --source . --output _site
+      - name: Validate published UTF-8 and every file checksum
+        run: python3 scripts/verify_site.py _site
+      - name: Commit only validated archive moves and refuse stale uploads
+        run: python3 scripts/commit_archive.py --source . --report "$RUNNER_TEMP/deb-archive.json" --expected-head "$GITHUB_SHA"
+      # checkout's GITHUB_TOKEN persists credentials; bot pushes do not trigger a second run.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy only the validated site
+        id: deployment
+        uses: actions/deploy-pages@v4

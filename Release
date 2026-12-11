@@ -1,0 +1,31 @@
+Origin: Taikula's Repo
+Label: Taikula's Repo
+Description: 自用插件收藏备份，有问题请卸载！！！
+Suite: stable
+Version: 1.0
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+MD5Sum:
+ bfeea93458d1675d0eeec01301b4a3fd           443271 Packages
+ c5d52b834720d729da6b3cbeb3c67806            94118 Packages.bz2
+ 1f58456619182138f91686d890ab2adc           115590 Packages.gz
+ e27a81d3fd635b0f3bd4ad78b2b47180            93200 Packages.xz
+ ded09c9b40bfb5973d7e3c649d042d2c            97929 Packages.zst
+SHA1:
+ ca9c6b67029d376c15cdbcee0b62a96b4f7a0d7f           443271 Packages
+ f880ef05e35c1b208067aa4b071aa589caad5a0f            94118 Packages.bz2
+ ff6f3259500cf821a6fa5f54fb3c2e68833f019b           115590 Packages.gz
+ f3fe4db75fc17b5fb7d6c7c4440226970956b3f4            93200 Packages.xz
+ 84b98341517420bff1a4100c1e5300069a3852a2            97929 Packages.zst
+SHA256:
+ 9eb3254ba8153007fcb3c91f15303cc0628d61b366e0e6ee36c8ef2eef8776c6           443271 Packages
+ 7cc12dc93f6ab27ea66a2b7b06fae5ae46016a8f2a0b92b913052982ea880668            94118 Packages.bz2
+ 93593a21a9ce41b841fe1f5617a1c1164b8dc16c1869f58962860e399ffb789a           115590 Packages.gz
+ 44ae6b673fe62cc65e6903c3caa154d613ad2bdc5a03a6d014f499b8fee42d5e            93200 Packages.xz
+ 92b04d3f97bebdd389ba85776b5d34245afacff503b80af49f9a17e66150e43d            97929 Packages.zst
+SHA512:
+ 38218465125bdcb4cd39e5769f1770b6d81b0605252ec1b37f8150748422a3fa22e3b84d1140508d5e9b74e750f746ab453c52b7378448ec30d56075889d400a           443271 Packages
+ 964b67902239a17f0da5c4df4400ab0c4dc33e165f4616606787201686e309fcd4f55aa5a0e1c33d8f0622e10f1a258a281ec19eecfb62b8af173cfc42e2be1a            94118 Packages.bz2
+ 838f6233599d7deddaf4c3382d6d6dcff1e9caff3a06d9cd3c615f960f88239de73155aed1fda4a3046f190e5b837208bb4317e850c362409222e487f3dfec8d           115590 Packages.gz
+ f047771492b6efca707dd5b70c3b9544f229ddeef1841d2c8159100fbbc92a31b5c1cddcfd3da2cd997f08b68a560a3909db737f7aac5c473965478c37eec5fb            93200 Packages.xz
+ 6b0e04f0c7e0d09491df0f9fcfa0bab2e7ab2bf38d9551c5a4cdc2e5a65ef1da3e9e7db4552a7af0c8d2e41e4a92f95157963b1344b55225f11accfc9b98f59f            97929 Packages.zst
